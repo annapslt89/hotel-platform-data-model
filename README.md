@@ -42,6 +42,4 @@ This code and documentation are licensed under the Creative Commons Attribution-
 
 For more details, see the full license [here](https://creativecommons.org/licenses/by-nc-nd/4.0/).
 
-For any questions regarding usage or permissions, please contact [Your Name] at [Your Email Address].
-
  
